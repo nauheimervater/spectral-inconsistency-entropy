@@ -3,6 +3,7 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25233827.svg)](https://doi.org/10.5281/zenodo.25233827)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0007--4317--9302-A6CE39.svg)](https://orcid.org/0009-0007-4317-9302)
 [![Release v1.1.0](https://img.shields.io/badge/Release-v1.1.0-orange.svg)](https://github.com/nauheimervater/spectral-inconsistency-entropy/releases/tag/v1.1.0)
 [![Paper: PDF](https://img.shields.io/badge/Paper-PDF-red.svg)](paper/Spectral_Inconsistency_Entropy.pdf)
 

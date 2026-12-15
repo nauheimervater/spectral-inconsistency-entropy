@@ -3,6 +3,7 @@ message: "If you use this software or paper, please cite it as below."
 authors:
   - family-names: "Nauheimer"
     given-names: "Thomas"
+    orcid: "https://orcid.org/0009-0007-4317-9302"
 title: "Spectral Inconsistency Entropy: Distinguishing Local from Systemic Contradictions in Pairwise Comparison Graphs"
 version: 1.1.0
 doi: "10.5281/zenodo.25233827"
