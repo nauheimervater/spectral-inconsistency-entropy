@@ -5,6 +5,7 @@ authors:
     given-names: "Thomas"
 title: "Spectral Inconsistency Entropy: Distinguishing Local from Systemic Contradictions in Pairwise Comparison Graphs"
 version: 1.1.0
+doi: "10.5281/zenodo.25233827"
 date-released: 2026-12-15
 url: "https://github.com/nauheimervater/spectral-inconsistency-entropy"
 repository-code: "https://github.com/nauheimervater/spectral-inconsistency-entropy"
