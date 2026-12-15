@@ -1,0 +1,46 @@
+item_u,item_v,wins_u,wins_v,total_comparisons
+anago (sea eel),ebi (shrimp),2848,2152,5000
+anago (sea eel),ika (squid),2809,2191,5000
+anago (sea eel),kappa-maki (cucumber roll),2823,2177,5000
+anago (sea eel),maguro (tuna),3395,1605,5000
+anago (sea eel),sake (salmon roe),3808,1192,5000
+anago (sea eel),tamago (egg),1285,3715,5000
+anago (sea eel),tekka-maki (tuna roll),4347,653,5000
+anago (sea eel),toro (fatty tuna),3625,1375,5000
+anago (sea eel),uni (sea urchin),2701,2299,5000
+ebi (shrimp),ika (squid),2570,2430,5000
+ebi (shrimp),kappa-maki (cucumber roll),2373,2627,5000
+ebi (shrimp),maguro (tuna),2848,2152,5000
+ebi (shrimp),sake (salmon roe),3449,1551,5000
+ebi (shrimp),tamago (egg),1420,3580,5000
+ebi (shrimp),tekka-maki (tuna roll),3785,1215,5000
+ebi (shrimp),toro (fatty tuna),2859,2141,5000
+ebi (shrimp),uni (sea urchin),2428,2572,5000
+ika (squid),kappa-maki (cucumber roll),2338,2662,5000
+ika (squid),maguro (tuna),2684,2316,5000
+ika (squid),sake (salmon roe),2941,2059,5000
+ika (squid),tamago (egg),1421,3579,5000
+ika (squid),tekka-maki (tuna roll),3311,1689,5000
+ika (squid),toro (fatty tuna),2645,2355,5000
+ika (squid),uni (sea urchin),2413,2587,5000
+kappa-maki (cucumber roll),maguro (tuna),3185,1815,5000
+kappa-maki (cucumber roll),sake (salmon roe),3573,1427,5000
+kappa-maki (cucumber roll),tamago (egg),1443,3557,5000
+kappa-maki (cucumber roll),tekka-maki (tuna roll),4223,777,5000
+kappa-maki (cucumber roll),toro (fatty tuna),3068,1932,5000
+kappa-maki (cucumber roll),uni (sea urchin),2459,2541,5000
+maguro (tuna),sake (salmon roe),3117,1883,5000
+maguro (tuna),tamago (egg),1131,3869,5000
+maguro (tuna),tekka-maki (tuna roll),3847,1153,5000
+maguro (tuna),toro (fatty tuna),2503,2497,5000
+maguro (tuna),uni (sea urchin),2025,2975,5000
+sake (salmon roe),tamago (egg),893,4107,5000
+sake (salmon roe),tekka-maki (tuna roll),3288,1712,5000
+sake (salmon roe),toro (fatty tuna),1779,3221,5000
+sake (salmon roe),uni (sea urchin),1651,3349,5000
+tamago (egg),tekka-maki (tuna roll),4414,586,5000
+tamago (egg),toro (fatty tuna),4101,899,5000
+tamago (egg),uni (sea urchin),3523,1477,5000
+tekka-maki (tuna roll),toro (fatty tuna),897,4103,5000
+tekka-maki (tuna roll),uni (sea urchin),1246,3754,5000
+toro (fatty tuna),uni (sea urchin),2036,2964,5000

@@ -1,8 +1,9 @@
 {
   "title": "Spectral Inconsistency Entropy: Distinguishing Local from Systemic Contradictions in Pairwise Comparison Graphs",
-  "description": "Scale- and potential-invariant Spectral Inconsistency Entropy (H) over the cycle-restricted 1-up-Laplacian for pairwise comparison graphs, including the universal Eckmann degeneracy proof on K_n, exact Dirichlet-Digamma isotropic asymptote, and cycle-leverage single-fault localization.",
+  "description": "Scale- and potential-invariant Spectral Inconsistency Entropy (H) over the cycle-restricted 1-up-Laplacian for pairwise comparison graphs, including the universal Eckmann degeneracy proof on K_n, exact Dirichlet-Digamma isotropic asymptote, matched-rho ROC-AUC benchmarks, cycle-leverage single-fault localization, and real-world empirical audits on LMArena Chatbot Arena 55k, NFL 2024/2025, and PrefLib Sushi.",
   "upload_type": "publication",
   "publication_type": "preprint",
+  "version": "1.1.0",
   "creators": [
     {
       "name": "Nauheimer, Thomas",
@@ -16,6 +17,8 @@
     "Spectral Entropy",
     "Pairwise Comparisons",
     "Simplicial Laplacian",
-    "Fault Localization"
+    "Fault Localization",
+    "RLHF",
+    "Chatbot Arena"
   ]
 }
